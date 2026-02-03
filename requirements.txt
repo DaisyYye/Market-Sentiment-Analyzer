@@ -1,0 +1,4 @@
+twikit
+vaderSentiment
+yfinance
+pandas
